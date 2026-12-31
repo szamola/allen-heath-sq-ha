@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to SQ mixer",
+        "description": "Select actual SQ channel numbers (not physical output sockets or layer positions). Comma-separated lists, empty list disables that category. Aux and Matrix defaults are suggestions only. Verify the fader law under Utility → General → MIDI before using faders. Setup only reads values.",
+        "data": {
+          "host": "Mixer IP address",
+          "port": "TCP port",
+          "midi_channel": "Mixer MIDI channel (1–16)",
+          "fader_law": "NRPN fader law (linear or audio)",
+          "inputs": "Input channels (1–48)",
+          "auxes": "Aux masters (1–12)",
+          "matrices": "Matrix masters (1–6, firmware/config dependent)",
+          "master": "LR master"
+        }
+      },
+      "reconfigure": {
+        "title": "Change channel selection or connection",
+        "description": "Select actual SQ channel numbers (not physical output sockets or layer positions). Comma-separated lists, empty list disables that category. Aux and Matrix defaults are suggestions only. Verify the fader law under Utility → General → MIDI before using faders. Setup only reads values.",
+        "data": {
+          "host": "Mixer IP address",
+          "port": "TCP port",
+          "midi_channel": "Mixer MIDI channel (1–16)",
+          "fader_law": "NRPN fader law (linear or audio)",
+          "inputs": "Input channels (1–48)",
+          "auxes": "Aux masters (1–12)",
+          "matrices": "Matrix masters (1–6, firmware/config dependent)",
+          "master": "LR master"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "No valid reply to the read-only MIDI query. Check IP, TCP port, MIDI channel and network.",
+      "invalid_selection": "Enter comma-separated unique channel numbers within the indicated ranges and select at least one channel.",
+      "already_configured": "This mixer address is already configured."
+    }
+  }
+}

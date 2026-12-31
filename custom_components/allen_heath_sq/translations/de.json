@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "SQ-Mischpult verbinden",
+        "description": "Gib die tatsächlichen SQ-Kanalnummern an (nicht Buchsen oder Faderpositionen). Kommagetrennte Listen; leer = Kategorie aus. Aux und Matrix sind nur Vorschläge. Vor Fader-Nutzung am Pult Utility → General → MIDI → NRPN Fader Law prüfen. Die Einrichtung liest nur Werte aus.",
+        "data": {
+          "host": "IP-Adresse des Pults",
+          "port": "TCP-Port",
+          "midi_channel": "Mixer-MIDI-Kanal (1–16)",
+          "fader_law": "NRPN Fader Law (linear oder audio)",
+          "inputs": "Input-Kanäle (1–48)",
+          "auxes": "Aux-Master (1–12)",
+          "matrices": "Matrix-Master (1–6, abhängig von Firmware/Konfiguration)",
+          "master": "LR-Master"
+        }
+      },
+      "reconfigure": {
+        "title": "Kanäle oder Verbindung ändern",
+        "description": "Gib die tatsächlichen SQ-Kanalnummern an (nicht Buchsen oder Faderpositionen). Kommagetrennte Listen; leer = Kategorie aus. Aux und Matrix sind nur Vorschläge. Vor Fader-Nutzung am Pult Utility → General → MIDI → NRPN Fader Law prüfen. Die Einrichtung liest nur Werte aus.",
+        "data": {
+          "host": "IP-Adresse des Pults",
+          "port": "TCP-Port",
+          "midi_channel": "Mixer-MIDI-Kanal (1–16)",
+          "fader_law": "NRPN Fader Law (linear oder audio)",
+          "inputs": "Input-Kanäle (1–48)",
+          "auxes": "Aux-Master (1–12)",
+          "matrices": "Matrix-Master (1–6, abhängig von Firmware/Konfiguration)",
+          "master": "LR-Master"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Keine gültige Antwort auf die Nur-Lese-MIDI-Abfrage. IP, Port, MIDI-Kanal und Netzwerk prüfen.",
+      "invalid_selection": "Eindeutige, kommagetrennte Kanalnummern im angegebenen Bereich wählen, mindestens einen Kanal.",
+      "already_configured": "Diese Pultadresse ist bereits eingerichtet."
+    }
+  }
+}
